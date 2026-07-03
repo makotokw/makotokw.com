@@ -19,6 +19,11 @@ yarn-error.log
 node_modules
 
 ### AI ###
-# Claude
-CLAUDE.local.md
+.worktrees/
 .claude/*.local.json
+.junie/memory
+.private-journal/
+.superpowers/
+*.local.md
+*.override.md
+specs/
